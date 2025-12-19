@@ -1,0 +1,55 @@
+h2{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: oblique;
+}
+body{background-image: url(counter-bg.c036dffcac6e48daa01f.jpg);}
+.header {
+    background-color: rgba(0, 0, 0, 0.489);
+    border-radius: 10px;
+    border: none;
+    margin: auto;
+    width: 490px;
+    height: 255px;
+    padding: 30px;
+    box-shadow: 0px 0px 15px #38bdf8;
+}
+p{
+    color: white;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: oblique;
+}
+.btn-info {
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: oblique;
+}
+.btn-info:hover {
+    background-color: orangered;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    font-family: cursive;
+    font-style: inherit;
+}
+.btn-info:active {
+    background-color: orangered;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    font-family: cursive;
+    font-style: inherit;
+}
+h2:hover{
+    color: paleturquoise;
+}
+p:hover{
+    color: rgb(235, 188, 102);
+}
+h1{
+    color: rgb(219, 237, 248);
+    font-family: 'Courier New', Courier, monospace;
+    font-style: initial;
+    padding: 30px;
+}
